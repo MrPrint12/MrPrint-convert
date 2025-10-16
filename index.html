@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MrPrint Convert — PDF to Word</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">📘</div>
+    <h1>MrPrint Convert</h1>
+    <p class="subtitle">Converta PDF em Word (DOCX) com design profissional e rapidez.</p>
+  </header>
+
+  <main class="card">
+    <div class="drop" id="dropArea">
+      <input id="fileInput" type="file" accept="application/pdf" style="display:none">
+      <p><strong>Arraste e solte um ficheiro PDF aqui</strong></p>
+      <p class="note">ou clique em “Escolher ficheiro” para iniciar a conversão.</p>
+
+      <div class="controls">
+        <button class="btn" id="chooseBtn"><i class="fa-solid fa-file-pdf"></i> Escolher ficheiro</button>
+        <button class="btn secondary" id="clearBtn"><i class="fa-solid fa-broom"></i> Limpar</button>
+        <div class="status" id="status">Nenhum ficheiro selecionado</div>
+      </div>
+
+      <div class="preview" id="preview" style="display:none"></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="convertBtn" disabled><i class="fa-solid fa-rotate"></i> Converter</button>
+      <a id="downloadLink" class="btn secondary" style="display:none"><i class="fa-solid fa-download"></i> Baixar DOCX</a>
+    </div>
+  </main>
+
+  <footer>© 2025 MrPrint • Conversor local (sem upload a servidores externos)</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/docx/7.5.0/docx.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
